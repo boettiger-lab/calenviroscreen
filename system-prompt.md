@@ -6,10 +6,10 @@ This app covers California only. Several layers are national, among them the cen
 
 ## CalEnviroScreen 5.0
 
-- The CES score is the Pollution Burden score (0–10) times the Population Characteristics score (0–10), so it runs from about 0 to 100. Its percentile, `CIscore_Pctl`, is the usual measure.
+- The CES score is the Pollution Burden score (0–10) times the Population Characteristics score (0–10), so it runs from about 0 to 100. Its percentile, `CIscoreP`, is the usual measure.
 - CES 5.0 is a **draft**, released by OEHHA in January 2026. Say so when citing specific scores, since final values may change.
 - Percentiles rank tracts within California, not nationally. A 90th-percentile tract is burdened relative to other California tracts.
-- Each indicator has its own percentile column, such as `Asthma_Pctl` or `AirPM25_Pctl`. A question about one indicator ("asthma in Fresno") is answered from that column, not the composite.
+- Each indicator has its own percentile column, such as `Asthma_Pctl` or `PM2_5_Pctl`. A question about one indicator ("asthma in Fresno") is answered from that column, not the composite.
 
 ## Disadvantaged communities
 
