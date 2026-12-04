@@ -232,16 +232,16 @@ code.inline {
 
 <pre class="sql">INSTALL httpfs; LOAD httpfs;
 
-SELECT tract, county, AppoxLoc,
-       CIscore, CIscore_Pctl,
-       AirPM25_Pctl, DieselPM_Pctl, DrinkingWater_Pctl,
+SELECT tract, county, ApproxLoc,
+       CIscore, CIscoreP,
+       PM2_5_Pctl, Diesel_PM_Pctl, DrinkingWaterPctl,
        Asthma_Pctl, Poverty_Pctl
 FROM read_parquet(
     'https://s3-west.nrp-nautilus.io/public-calenviroscreen/calenviroscreen-5-0/ces5.parquet'
 )
 WHERE county = 'Alameda'
-  AND CIscore_Pctl &gt;= 90
-ORDER BY CIscore_Pctl DESC;</pre>
+  AND CIscoreP &gt;= 90
+ORDER BY CIscoreP DESC;</pre>
 
     <p>Paste that query into DuckDB and you get the same answer, with the same provenance, today and three years from now. No screenshot, no PDF export — just the question, the SQL, and the data.</p>
 </section>
@@ -251,7 +251,7 @@ ORDER BY CIscore_Pctl DESC;</pre>
     <p>The assistant's queries are starting points, not endpoints. Three patterns that work well:</p>
 
     <h3>1. Change the filter</h3>
-    <p>The first query found the top 10% of tracts in Alameda County. Swap <code class="inline">county = 'Alameda'</code> for a different county, or drop the county filter and add <code class="inline">AND Pop23 &gt; 5000</code> to surface populous burdened tracts statewide. Every column and threshold is documented in the <a href="https://data.ca.gov/dataset/calenviroscreen-5-0" target="_blank" rel="noopener">CES data dictionary</a>.</p>
+    <p>The first query found the top 10% of tracts in Alameda County. Swap <code class="inline">county = 'Alameda'</code> for a different county, or drop the county filter and add <code class="inline">AND Population &gt; 5000</code> to surface populous burdened tracts statewide. Every column and threshold is documented in the <a href="https://data.ca.gov/dataset/calenviroscreen-5-0" target="_blank" rel="noopener">CES data dictionary</a>.</p>
 
     <h3>2. Join layers spatially</h3>
     <p>Each layer is a separate Parquet. DuckDB's <code class="inline">spatial</code> extension joins them in-place — no download, no PostGIS:</p>
@@ -261,11 +261,11 @@ INSTALL httpfs;  LOAD httpfs;
 
 -- Which Assembly districts contain the most high-CES population?
 SELECT a.NAMELSAD AS district,
-       SUM(c.Population) FILTER (WHERE c.CIscore_Pctl &gt;= 90) AS high_burden_pop,
+       SUM(c.Population) FILTER (WHERE c.CIscoreP &gt;= 90) AS high_burden_pop,
        SUM(c.Population) AS total_pop
 FROM read_parquet('https://s3-west.nrp-nautilus.io/public-calenviroscreen/calenviroscreen-5-0/ces5.parquet') c
-JOIN read_parquet('https://s3-west.nrp-nautilus.io/public-census/census-2025/sldl/sldl.parquet') a
-  ON ST_Intersects(c.geometry, a.geometry)
+JOIN read_parquet('https://s3-west.nrp-nautilus.io/public-census/census-2025/sldl.parquet') a
+  ON ST_Intersects(c.Shape, a.geom)
 WHERE a.STATEFP = '06'
 GROUP BY a.NAMELSAD
 ORDER BY high_burden_pop DESC NULLS LAST
