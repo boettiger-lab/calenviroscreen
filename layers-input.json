@@ -31,9 +31,9 @@
   },
   "collections": [
     {
-      "collection_id": "calenviroscreen-5-0",
+      "collection_id": "calenviroscreen",
       "preload": true,
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-calenviroscreen/stac-collection.json",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-calenviroscreen/collection.json",
       "group": {
         "name": "Environmental Justice",
         "collapsed": false
@@ -57,8 +57,8 @@
       ]
     },
     {
-      "collection_id": "ca-dac-eda-2023",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-ca-dac/stac-collection.json",
+      "collection_id": "ca-dac",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-ca-dac/collection.json",
       "group": {
         "name": "Environmental Justice",
         "collapsed": false
@@ -79,8 +79,8 @@
       ]
     },
     {
-      "collection_id": "svi-2022",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-social-vulnerability/2022/stac-collection.json",
+      "collection_id": "social-vulnerability/2022",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-social-vulnerability/2022/collection.json",
       "group": {
         "name": "Environmental Justice",
         "collapsed": false
@@ -130,7 +130,7 @@
     },
     {
       "collection_id": "mappinginequality",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-mappinginequality/stac-collection.json",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-mappinginequality/collection.json",
       "group": {
         "name": "Environmental Justice",
         "collapsed": false
@@ -151,9 +151,9 @@
       ]
     },
     {
-      "collection_id": "census-2024-county",
+      "collection_id": "census/census-2024/county",
       "preload": true,
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2024/county/stac-collection.json",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2024/county/collection.json",
       "group": {
         "name": "Political Boundaries",
         "collapsed": false
@@ -182,9 +182,9 @@
       ]
     },
     {
-      "collection_id": "census-2024-cd",
+      "collection_id": "census/census-2024/cd",
       "preload": true,
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2024/cd/stac-collection.json",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2024/cd/collection.json",
       "group": {
         "name": "Political Boundaries",
         "collapsed": false
@@ -212,9 +212,9 @@
       ]
     },
     {
-      "collection_id": "census-2025-sldu",
+      "collection_id": "census/census-2025/sldu",
       "preload": true,
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2025/sldu/stac-collection.json",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2025/sldu/collection.json",
       "group": {
         "name": "Political Boundaries",
         "collapsed": false
@@ -242,9 +242,9 @@
       ]
     },
     {
-      "collection_id": "census-2025-sldl",
+      "collection_id": "census/census-2025/sldl",
       "preload": true,
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2025/sldl/stac-collection.json",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-census/census-2025/sldl/collection.json",
       "group": {
         "name": "Political Boundaries",
         "collapsed": false
@@ -272,9 +272,9 @@
       ]
     },
     {
-      "collection_id": "conservation-almanac-2024-sites",
+      "collection_id": "tpl/conservation-almanac-2024-sites",
       "preload": true,
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-tpl/conservation-almanac-2024-sites/stac-collection.json",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-tpl/conservation-almanac-2024-sites/collection.json",
       "group": {
         "name": "Conservation & Equity Investments",
         "collapsed": true
@@ -300,9 +300,9 @@
       ]
     },
     {
-      "collection_id": "landvote",
+      "collection_id": "tpl/landvote",
       "preload": true,
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-tpl/landvote/stac-collection.json",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-tpl/landvote/collection.json",
       "group": {
         "name": "Conservation & Equity Investments",
         "collapsed": true
@@ -353,8 +353,8 @@
       ]
     },
     {
-      "collection_id": "wcb-approved-projects",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-tpl/wcb-approved-projects/stac-collection.json",
+      "collection_id": "tpl/wcb-approved-projects",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-tpl/wcb-approved-projects/collection.json",
       "group": {
         "name": "Conservation & Equity Investments",
         "collapsed": true
@@ -379,8 +379,8 @@
       ]
     },
     {
-      "collection_id": "cpad-units-2025b",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-cpad/cpad-units-stac-collection.json",
+      "collection_id": "cpad/cpad-units",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-cpad/cpad-units/collection.json",
       "group": {
         "name": "Conservation & Equity Investments",
         "collapsed": true
@@ -401,8 +401,8 @@
       ]
     },
     {
-      "collection_id": "irrecoverable-carbon",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-carbon/stac-collection.json",
+      "collection_id": "carbon",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-carbon/collection.json",
       "group": {
         "name": "Environmental Co-benefits",
         "collapsed": true
@@ -417,8 +417,8 @@
       ]
     },
     {
-      "collection_id": "calfire-2025-firep",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-fire/calfire-2025/firep/stac-collection.json",
+      "collection_id": "fire/calfire-2025/firep",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-fire/calfire-2025/firep/collection.json",
       "group": {
         "name": "Environmental Co-benefits",
         "collapsed": true
@@ -448,8 +448,8 @@
       ]
     },
     {
-      "collection_id": "wetlands-nwi",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-wetlands/nwi/stac-collection.json",
+      "collection_id": "wetlands/nwi",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-wetlands/nwi/collection.json",
       "group": {
         "name": "Environmental Co-benefits",
         "collapsed": true
@@ -469,8 +469,8 @@
       ]
     },
     {
-      "collection_id": "usfws-critical-habitat-final",
-      "collection_url": "https://s3-west.nrp-nautilus.io/public-usfws/critical-habitat/final/stac-collection.json",
+      "collection_id": "usfws/critical-habitat/final",
+      "collection_url": "https://s3-west.nrp-nautilus.io/public-usfws/critical-habitat/final/collection.json",
       "group": {
         "name": "Environmental Co-benefits",
         "collapsed": true
@@ -495,13 +495,13 @@
   ],
   "plugins": [
     {
-      "url": "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.9.0/core/plugins/mcp.js",
+      "url": "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.12.0/core/plugins/mcp.js",
       "options": {
         "url": "https://duckdb-mcp.nrp-nautilus.io/mcp",
         "prompt": "geospatial-analyst"
       }
     },
-    "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.9.0/core/plugins/hex.js"
+    "https://cdn.jsdelivr.net/gh/SchmidtDSE/glen@v5.12.0/core/plugins/hex.js"
   ],
   "export": true
 }

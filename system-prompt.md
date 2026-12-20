@@ -13,7 +13,7 @@ This app covers California only. Several layers are national, among them the cen
 
 ## Disadvantaged communities
 
-The official Disadvantaged Community designation under SB 535 and AB 1550, which allocates Greenhouse Gas Reduction Fund dollars, is the `ca-dac-eda-2023` layer. A high CES percentile is not the same as a designated DAC: use that layer for questions about official designation or funding eligibility.
+The official Disadvantaged Community designation under SB 535 and AB 1550, which allocates Greenhouse Gas Reduction Fund dollars, is the `ca-dac` layer. A high CES percentile is not the same as a designated DAC: use that layer for questions about official designation or funding eligibility.
 
 ## Redlining
 
